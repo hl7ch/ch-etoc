@@ -1,7 +1,7 @@
 {
   "package-id" : "ch.fhir.ig.ch-etoc",
-  "version" : "3.0.1",
-  "path" : "http://fhir.ch/ig/ch-etoc/3.0.1",
+  "version" : "3.0.2",
+  "path" : "http://fhir.ch/ig/ch-etoc/3.0.2",
   "mode" : "milestone",
   "status" : "trial-use",
   "sequence" : "STU 3",

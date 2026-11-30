@@ -39,7 +39,7 @@ Description: "HistoryofIllnessesCondition"
 //---------
 Instance: MedicationEtoc1
 InstanceOf: CHCoreMedication
-Title: "Medication at Medical Referral"
+Title: "Medication at Medical Referral (Erdabyclor)"
 Description: "Medication at Medical Referral"
 * code.text = "Erdabyclor"
 
@@ -52,7 +52,7 @@ Usage: #inline
 //---------
 Instance: MedicationEtoc2
 InstanceOf: CHCoreMedication
-Title: "Medication at Medical Referral"
+Title: "Medication at Medical Referral (Morphin)"
 Description: "Medication at Medical Referral"
 * code.text = "Morphin"
 
@@ -65,7 +65,7 @@ Usage: #inline
 //---------
 Instance: MedicationEtoc3
 InstanceOf: CHCoreMedication
-Title: "Medication at Medical Referral"
+Title: "Medication at Medical Referral (Nitroglycerin)"
 Description: "Medication at Medical Referral"
 * code.text = "Nitroglycerin 0.8 mg s.L.; 16h15"
 

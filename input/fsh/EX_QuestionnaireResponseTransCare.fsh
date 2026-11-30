@@ -656,7 +656,7 @@ Allergies and Intolerances
 * item[=].text = "Allergien und Intoleranzen"
 
 * item[=].item[+].linkId = "allergyIntolerance.status"
-* item[=].item[=].text = "Bekannte Allergien / Intoleranzen"
+* item[=].item[=].text = "Allergien / Intoleranzen"
 
 /* ---------------------------------------------------------------------------
 Immunizationstatus
@@ -674,7 +674,7 @@ Lab
 * item[=].text = "Labor"
 
 * item[=].item[+].linkId = "lab.result"
-* item[=].item[=].text = "Laborresultate"
+* item[=].item[=].text = "Laborresultat"
 
 /* ---------------------------------------------------------------------------
 Pathology
@@ -692,7 +692,7 @@ Imaging
 * item[=].text = "Bildgebung"
 
 * item[=].item[+].linkId = "imaging.result"
-* item[=].item[=].text = "Befund aus der Bildgebung"
+* item[=].item[=].text = "Befunde aus der Bildgebung"
 
 /* ---------------------------------------------------------------------------
 Cardiology
