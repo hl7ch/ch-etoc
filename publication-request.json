@@ -2,7 +2,6 @@
   "package-id" : "ch.fhir.ig.ch-etoc",
   "version" : "3.0.2",
   "path" : "http://fhir.ch/ig/ch-etoc/3.0.2",
-  "ci-build" : "https://build.fhir.org/ig/hl7ch/ch-etoc",
   "mode" : "technical-correction",
   "status" : "trial-use",
   "sequence" : "STU 3",
