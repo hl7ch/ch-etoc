@@ -24,6 +24,7 @@ contact:
         value: https://www.hl7.ch
 dependencies:
   ch.fhir.ig.ch-core: 7.0.0
+  ch.fhir.ig.ch-term: 3.5.x
   ch.fhir.ig.ch-orf: 3.0.3
   
 pages:

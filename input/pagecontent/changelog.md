@@ -5,6 +5,7 @@ All significant changes to this FHIR implementation guide will be documented on 
 Updated dependencies; applied corresponding IG updates and technical fixes required by the updated HL7 IG Publisher.
 * Update dependencies
    * CH Core: 6.0.0 -> 7.0.0
+   * CH Term: 3.5.x (new direct dependency)
    * CH ORF: 3.0.2 -> 3.0.3
 * Fixes for IG Publisher 3: unique titles for the Medication examples, menu dropdown links, download link to ../package.tgz
 * Fix QuestionnaireResponse examples: item texts for allergyIntolerance.status, lab.result and imaging.result aligned with the Questionnaire
