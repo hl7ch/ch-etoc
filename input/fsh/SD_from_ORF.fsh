@@ -19,6 +19,7 @@ This IG follows the Swiss eHealth Exchange Format Handbook Part I: Service Reque
 the implementaion of the user interface."
 
 * intent MS
+* orderDetail ^short = "Additional order information"
 /*------- category -------
 Reserved for specification of a particular form for referrals to clinical subspecialities. As this is a generic referral, leave empty.
 */

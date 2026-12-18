@@ -9,6 +9,7 @@ Updated dependencies; applied corresponding IG updates and technical fixes requi
    * CH ORF: 3.0.2 -> 3.0.3
 * Fixes for IG Publisher 3: unique titles for the Medication examples, menu dropdown links, download link to ../package.tgz
 * Fix QuestionnaireResponse examples: item texts for allergyIntolerance.status, lab.result and imaging.result aligned with the Questionnaire
+* Short description for ServiceRequest.orderDetail in the CH eTOC ServiceRequest profile, so that the links from the Questionnaires resolve
 
 ### STU 3 Technical Correction (2025-12-16)
 Updated dependencies to the latest Swiss Implementation Guide versions; applied corresponding IG updates and technical fixes required by the updated HL7 IG Publisher.
