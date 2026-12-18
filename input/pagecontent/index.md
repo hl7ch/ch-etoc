@@ -3,7 +3,11 @@ The CH eTransition of Care (CH eTOC) Implementation Guide defines the content of
 
 CH eTOC is intended primarily for use in directional information exchange and for the use in the SWISS EPR. It however may be implemented in other settings too.
 
+<div markdown="1" class="stu-note">
+
 [Significant changes, open and closed issues.](changelog.html)
+
+</div>
 
 **Download:**
 You can download this implementation guide in [npm format](https://confluence.hl7.org/display/FHIR/NPM+Package+Specification) from [here](../package.tgz).

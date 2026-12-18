@@ -1,6 +1,8 @@
 
 All significant changes to this FHIR implementation guide will be documented on this page.   
 
+### v3.0.3 (unreleased)
+
 ### STU 3 Technical Correction - v3.0.2 (2026-12-18)
 Updated dependencies; applied corresponding IG updates and technical fixes required by the updated HL7 IG Publisher.
 * Update dependencies
